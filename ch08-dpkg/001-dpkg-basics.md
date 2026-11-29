@@ -62,5 +62,18 @@ In the case of **dpkg -l btop** the **Status** is **ii** and in the case of **dp
 The **install ok installed** is actually three columns:  
 1. The first **install** is called the **Desired State** and **install** is one of the possible values for this column.  
 2. The **ok** is the **Error Flag** column. The other value for this column can be **reinstreq** meaning **Reinstall Required**.  
-3. The third column **installed** is the **Current State** of the package, and **installed** is one of the possible values for this column.  
+3. The third column **installed** is the **Current State** of the package, and **installed** is one of the possible values for this column. <br>  
+
+## dpkg -S and dpkg -L commands  
+The command **dpkg -S /path-to-directory-or-file** outputs the package that owns the directory or file that was provided as an argument.  
+For example, in the **/etc** directory of my Ubuntu Server VM there's a directory by the name **vmware-tools**. I did NOT install any VMware related packages
+and want to find out which package owns this directory and the contents of the directory.  
+Using the command **dpkg -S /etc/vmware-tools** I found out that the package **open-vm-tools** owns the directory and its contents.  
+The command **dpkg -L package-name** does the above process in reverse.  
+If I execute the command **dpkg -L open-vm-tools**, it lists all the directories and files the package owns; by that way I can confirm that **open-vm-tools**
+own the directory **/etc/vmware-tools**.  
+Image below shows the operation of both the commands <br>  
+<img width="747" height="609" alt="image" src="https://github.com/user-attachments/assets/efb5656e-b2c5-4d95-bdb7-aa13f5db6d99" />  
+
+## Installing/Upgrading and Removing packages with dpkg  
 

@@ -76,4 +76,16 @@ Image below shows the operation of both the commands <br>
 <img width="747" height="609" alt="image" src="https://github.com/user-attachments/assets/efb5656e-b2c5-4d95-bdb7-aa13f5db6d99" />  
 
 ## Installing/Upgrading and Removing packages with dpkg  
+The command **dpkg -i package-name.deb** installs the package. **dpkg** does not print any success messages when the installation has been successful, but notifies error. As mentioned
+earlier **dpkg** does NOT resolve dependencies by itself.  
+If the installation command is executed again, **dpkg** simply overwrites the existing package.  
+If the installation package is newer than the existing package, **dpkg** overwrites the existing package. <br>  
+<img width="781" height="897" alt="image" src="https://github.com/user-attachments/assets/ac75dcbf-8bd7-4dd8-a0fb-9d0b0e9b4f35" />  
+The image above displays the installation of the **net-tools** package using **dpkg**. I have executed the installation for the second time, and I notice the package is overwritten. This
+can be noted from the **Unpacking net-tools (version) over (version)**. <br>  
 
+The command **dpkg -r package-name** removes the package but not the configuration files(if the package comes with configuration files). The command **dpkg -P package-name** removes the package along with the configuration files(if the package originally came with configuration files). <br>  
+<img width="838" height="349" alt="image" src="https://github.com/user-attachments/assets/d0287160-989b-4c27-a50e-d38ae1f08063" />  
+In the image above, after removing the **net-tools** package I was hoping to see the status **rc** that is **Removed but config files remain**. However that wasn't the case.  
+Since **net-tools** package does NOT have any configuration files, the package in its entirety has been removed.  
+The option **-r** denotes **remove** and the option **-P** denotes **purge**.  

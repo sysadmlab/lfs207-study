@@ -22,13 +22,13 @@ While **apt** is enough to perform all interactive activities, **apt-get** and *
 ### Layer - **Sources**  
 The **Source** is found in the **/etc/apt/sources.list.d/ubuntu.sources** file- as shown in the image below <br>  
 <img width="664" height="305" alt="image" src="https://github.com/user-attachments/assets/8fb96a84-7a99-4b88-ad92-fa9be7795826" />  
-The **Source** tell the address (underlined in the picture) of the repository where packages are found.  
+The **Source** tells the address (underlined in the picture) of the repository where packages are found.  
 The **Source** also has **Suites** and **Components** -underlined in the image below <br>  
 <img width="664" height="305" alt="image" src="https://github.com/user-attachments/assets/92ec5857-e7ea-4008-ac6b-366e246c6492" />  
 In the first section of the **Source**, I see 3 Suites and 4 Components; In the second section there is 1 Suite and 4 Components; The architecture is **amd64**. <br>  
 
 ### Layer - **Indexes**  
-The Indexes are calculated as **Suites** x **Components** x **Architecture**. Based on this caluclation, in my Ubuntu Server, I should have 16 Indexes in Total ((3x4)+(1x4)) x 1 Architecture).  
+The Indexes are calculated as **Suites** x **Components** x **Architecture**. Based on this calculation, in my Ubuntu Server, I should have 16 Indexes in Total ((3x4)+(1x4)) x 1 Architecture.  
 The Indexes have information about the **packages** - package name, version, dependencies, filename, size, and description.  One record for every package - Like a catalogue of items.  
 The **Index** is located at **/var/lib/apt/lists** - as shown in the image below <br>  
 <img width="1404" height="472" alt="image" src="https://github.com/user-attachments/assets/4addd1b6-f8ea-464a-8d8a-dcf8c1ac515a" />  

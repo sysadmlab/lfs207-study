@@ -1,12 +1,13 @@
-# Advanced Packing Tool (apt)  
+# Advanced Packaging Tool (apt)  
 In the earlier Chapter, I learnt about the **dpkg** tool that can install **.deb** packages saved locally in Debian-based Linux distributions.  
-I also understood that **dpkg** does NOT have an idea about anything outside the local computer -such as repositories- or can handle dependencies while installing packages.  
+I also understood that **dpkg** does NOT have an idea about anything outside the local computer -such as repositories- and cannot handle dependencies while installing packages.  
 So, if a package requires a dependency package to be installed, **dpkg** will fail. <br> 
 
 The Advanced Packaging Tool (**apt**) is a higher level utility for Debian-based systems and works on top of **dpkg**.  
 Unlike **dpkg**, **apt** knows about repositories and can resolve dependency requirements while installing packages.  
 In the **dpkg** chapter, the course material mentioned about the usage of the command **apt -f install** to fix an installation that has failed with **dpkg**.  
-Even though **apt** handles the dependencies and downloads the **.deb** files to the local machine, it calls **dpkg** to do the installation. <br>  
+Even though **apt** handles the dependencies and downloads the **.deb** files to the local machine, it calls **dpkg** to do the installation.  
+**apt** can read the **dpkg** database located at **/var/lib/dpkg** to know what is already installed. <br>  
 
 The main utilities are **apt**, **apt-get**, and **apt-cache**. <br>  
 **apt-get** installs, removes, and upgrades packages.  
@@ -27,7 +28,7 @@ The **Source** also has **Suites** and **Components** -underlined in the image b
 In the first section of the **Source**, I see 3 Suites and 4 Components; In the second section there is 1 Suite and 4 Components; The architecture is **amd64**. <br>  
 
 ### Layer - **Indexes**  
-The Indexes are calculated as **Suites** x **Components** x **Architecture**. Based on this caluclation, in my Ubuntu Server, I should have 16 Indexes in Total (3x4 + 1x4 + 1 Architecture).  
+The Indexes are calculated as **Suites** x **Components** x **Architecture**. Based on this caluclation, in my Ubuntu Server, I should have 16 Indexes in Total ((3x4)+(1x4)) x 1 Architecture).  
 The Indexes have information about the **packages** - package name, version, dependencies, filename, size, and description.  One record for every package - Like a catalogue of items.  
 The **Index** is located at **/var/lib/apt/lists** - as shown in the image below <br>  
 <img width="1404" height="472" alt="image" src="https://github.com/user-attachments/assets/4addd1b6-f8ea-464a-8d8a-dcf8c1ac515a" />  
@@ -41,7 +42,9 @@ Below the **apt** layer sits **dpkg** which is called by **apt** to do the insta
 
 ## Flow of events  
 Action 1: When I execute the command **apt update** or **apt-get update**, the **Sources** are read and the **Indexes** are downloaded. <br>  
-Action 2: Then with the help of **apt search** or **apt-cache search** I can search for packages. Although I can run these commands and search for packages, from the local cache, without performing Action 1,           an update refreshes the **Indexes** and provides up-to-date information. <br>  
-Action 3: Once I have found the right package, I can execute the command **apt install** or **apt-get install**. When I execute either of the commands, **apt** works out the dependencies, downloads the
-          the relevant packages to the cache, verifies the packages, and calls **dpkg** to perform the installation (although **apt** keeps the control). <br>  
-Action 4: After **dpkg** has done the installation, it writes to its database located at **/var/lib/dpkg**.  
+Action 2: Then with the help of **apt search** or **apt-cache search** I can search for packages. Although I can run these commands and search for packages, from the local copy of Indexes, 
+          without performing Action 1, an update refreshes the **Indexes** and provides up-to-date information. <br>  
+Action 3: Once I have found the right package, I can execute the command **apt install** or **apt-get install**. When I execute either of the commands, **apt** works out the dependencies, 
+          downloads the relevant packages to the cache, verifies the packages, and calls **dpkg** to perform the installation (although **apt** keeps the control). <br>  
+Action 4: After **dpkg** has done the installation, it writes to its database located at **/var/lib/dpkg**. <br>  
+After a successful installation **apt** deletes the **.deb** files in the cache, but **apt-get** keeps them.  

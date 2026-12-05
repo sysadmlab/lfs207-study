@@ -16,4 +16,6 @@
 
 **sudo apt autoremove** or **sudo apt-get autoremove** - removes dependencies that were automatically installed and no longer needed by any package. <br>  
 
+**sudo apt clean** or **sudo apt-get clean** - removes the downloaded **.deb** files from the cache and frees disk space. <br>  
+
 <img width="1284" height="251" alt="Screenshot From 2026-12-05 23-31-48" src="https://github.com/user-attachments/assets/7e531bce-b49e-4d69-8e46-9d8a122e21b9" />  

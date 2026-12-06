@@ -1,6 +1,8 @@
 # Commonly used apt commands  
 
 **sudo apt update** or **sudo apt-get update** - downloads/refreshes up-to-date Package Indexes and Contents Indexes (if apt-file is installed). <br>  
+<img width="756" height="366" alt="Screenshot From 2026-12-06 16-18-39" src="https://github.com/user-attachments/assets/434bac63-5561-44f3-9456-af012d101b48" />  
+**apt update** gives extra information about how many packages can beupgraded. **apt-get update** just does the job and keeps the output minimal. <br>  
 
 **sudo apt install package** or **sudo apt-get install package** - to install the mentioned package and its dependencies. <br>  
 

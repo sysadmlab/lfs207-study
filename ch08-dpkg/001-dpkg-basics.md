@@ -15,7 +15,7 @@ Debian-based systems have two levels of package management tools:
 For this module, I have downloaded the **net-tools** package which is **not** available, by default, on my Ubuntu Server 24.04. I wanted to use the **ifconfig** tool
 which has been replaced by the **ip** tool. <br>  
 <img width="1250" height="719" alt="Screenshot From 2026-11-19 11-26-05" src="https://github.com/user-attachments/assets/9cea5110-df94-4f69-b144-7d77f96b7396" />  
-As seen in the image above, the file I downloaded is named **net-tools_2.10-1.3_amd64.deb**. dpkg packages are named **(packagename)_(version)-(revision_number)_(architecture).deb**. <br>  
+As seen in the image above, the file I downloaded is named **net-tools\_2.10-1.3\_amd64.deb**. dpkg packages are named **(packagename)\_(version)-(revision_number)\_(architecture).deb**. <br>  
 
 I want to observe what is inside this **.deb** file and to achieve that, I need to use the **ar** archive tool - which is not available, by default, on my Ubuntu Server VM.  
 The **ar** utility is part of the **binutils** package and I will install it using **apt**.  

@@ -2,7 +2,7 @@
 Similar to **dpkg** in Debian-based distributions, **rpm** is the low-level package manager for Red Hat-based and SUSE-based family of Linux distributions. <br>  
 
 ## Naming Convention  
-While package names in Debian systems are of the format - **Name**_**Version**-**Revision**_**Architecture**.**deb**, **rpm** packages take the format:
+While package names in Debian systems are of the format - **Name**(_)**Version**-**Revision**(_)**Architecture**.**deb**, **rpm** packages take the format:
 **Name**-**Version**-**Release**.**distro**.**architecture**.**rpm** <br>  
 <img width="546" height="699" alt="image" src="https://github.com/user-attachments/assets/4e38ff49-c4f6-47d7-bcac-af90f9a5fd47" /> <br>  
 

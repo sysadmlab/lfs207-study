@@ -23,11 +23,11 @@ Using the command **ar t net-tools_2.10-1.3_amd64.deb** I can list the contents 
 1. debian-binary  
 2. control.tar.xz  
 3. data.tar.xz <br>  
-<img width="689" height="135" alt="Screenshot From 2026-11-19 14-51-35" src="https://github.com/user-attachments/assets/3a214e70-42f4-4722-9f38-5748de282f9e" />  
+<img width="689" height="135" alt="Screenshot From 2026-11-19 14-51-35" src="https://github.com/user-attachments/assets/3a214e70-42f4-4722-9f38-5748de282f9e" /> <br>  
 The file **debian-binary** has the text **2.0** in it. This file tells **dpkg** which version of the **.deb** format this package uses. <br>
-<img width="704" height="277" alt="Screenshot From 2026-11-22 20-31-14" src="https://github.com/user-attachments/assets/19706c8f-f90a-44b5-b7de-5defb112a792" />
-The file **control.tar.xz** contains the metadata of the package and scripts those that **dpkg** reads and stores in its database.
-The file **data.tar.xz** contains the actual binaries that are copied to the system.
+<img width="704" height="277" alt="Screenshot From 2026-11-22 20-31-14" src="https://github.com/user-attachments/assets/19706c8f-f90a-44b5-b7de-5defb112a792" /> <br>
+The file **control.tar.xz** contains the metadata of the package and scripts those that **dpkg** reads and stores in its database.  
+The file **data.tar.xz** contains the actual binaries that are copied to the system.  
 
 ## Downloading a source package  
 To download a source package, the command is **apt-get source (package_name)**.  

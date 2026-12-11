@@ -12,5 +12,4 @@ So I had to make a separate page to list the six main modes. Hence I'm inserting
 | Freshen | `-F`   | Upgrade a package only if it's already installed          |    
 
 ### Example:  
-I have to **query** the **rpm** database to list an installed package. Hence, I'd use the query mode option **-q**. Along with the option **-a**, I can list all installed packages.  
-The command **rpm -qa** will list all installed packages.  
+If have to **query** the **rpm** database to list an installed package, I'd use the query mode option **-q**. Option **-q** combined with option **-a**, would list all installed packages.  

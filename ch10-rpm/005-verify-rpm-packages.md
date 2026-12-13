@@ -55,3 +55,12 @@ So after I intentionally edited the **/etc/logrotate.conf** file, Size, Contents
 I have no reverted the changed I made to the **/etc/logrotate.conf** file. When I executed the command again, all the checks have passed except for the **Time**(last modified), a result I expected.
 
 <img width="580" height="90" alt="reverting-changes-logrotate" src="https://github.com/user-attachments/assets/4dd91da1-1a55-4be0-98e4-b0a8b3fc063f" />
+
+### Note
+In the **Installing rpm packages** lesson, I noticed the use of the option **-v** for verbose. I wanted to check if this option can be combined with the **-V** for verify option.
+
+When I executed the command **rpm -V zsh**, if everything is consistent I do NOT see an output.
+
+So I though what would happen if I executed **rpm -Vv zsh**, and I see the verbose reponse. **rpm** verifies every file in the package and reports it to standard output.
+
+<img width="689" height="318" alt="rpm-V-versus-rpm-Vv" src="https://github.com/user-attachments/assets/5f447ab3-88c0-48b1-bce8-84f395702278" />

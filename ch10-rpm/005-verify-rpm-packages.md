@@ -3,6 +3,7 @@
 The command **rpm -V package-name** can be used to verify whether files belonging to a package are consistent with the rpm database.
 
 When I execute the command **rpm -V net-tools** a series of checks are performed. If the package is consistent then **there is NO output** (as shown below).
+
 <img width="635" height="132" alt="no-output-when-consistent" src="https://github.com/user-attachments/assets/08729ead-cf7e-433c-8dc7-e4c694920207" />
 
 Only when something does NOT add up, does the **rpm -V** command produce an output. For example let's consider the following example:

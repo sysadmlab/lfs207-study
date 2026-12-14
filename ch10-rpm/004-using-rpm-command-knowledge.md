@@ -1,6 +1,6 @@
 ## Update to MEGAsync issue - 14122026-1053
 
-I ran **sudo dnf upgrade --refresh a while ago and noticed that there were no downgrades or skipped packages.
+I ran **sudo dnf upgrade --refresh** a while ago and noticed that there were no downgrades or skipped packages.
 
 Checking the messages further, it appears that Megasync has rebuilt their app to support Qt 6.12. The nessage log can be found at - ch10-rpm/dnfupgrade14122026-1033.txt
 

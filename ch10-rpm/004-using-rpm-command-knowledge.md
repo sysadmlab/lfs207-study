@@ -1,3 +1,26 @@
+## Update to MEGAsync issue - 14122026-1053
+
+I ran **sudo dnf upgrade --refresh a while ago and noticed that there were no downgrades or skipped packages.
+
+Checking the messages further, it appears that Megasync has rebuilt their app to support Qt 6.12. The nessage log can be found at - ch10-rpm/dnfupgrade14122026-1033.txt
+
+The Package version has remained the same, but the release has changed.
+
+The following image shows the installed and available Megasync packages:
+
+<img width="791" height="328" alt="megasync-installed-available-pkgs" src="https://github.com/user-attachments/assets/69a789a0-32a4-437f-89ee-0fbfe26fec03" />
+
+The following image shows information such as the **build date** of the rebuilt package:
+
+<img width="1718" height="615" alt="rebuilt-pkg-build-date" src="https://github.com/user-attachments/assets/421cd08b-a9b7-4045-85ed-6eab0012179a" />
+
+### To Conclude, I will continue with the operation and upgrade my system. I believe that there is no need to use the --exclude=megasync parameter.
+
+<br>
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
 ## Real-world case: MEGAsync blocking a Qt update (Fedora 45, 12 Dec 2026)
 
 ### Situation

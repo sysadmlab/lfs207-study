@@ -1,0 +1,152 @@
+Updating and loading repositories:
+ Fedora 45 - x86_64 - Updates           100% |   6.5 KiB/s |   4.8 KiB |  00m01s
+ RPM Fusion for Fedora 45 - Nonfree - U 100% |   9.8 KiB/s |   8.3 KiB |  00m01s
+ RPM Fusion for Fedora 45 - Nonfree     100% |  10.6 KiB/s |   9.0 KiB |  00m01s
+ RPM Fusion for Fedora 45 - Free - Upda 100% |  10.4 KiB/s |   8.2 KiB |  00m01s
+ RPM Fusion for Fedora 45 - Free        100% |  11.3 KiB/s |   8.9 KiB |  00m01s
+ Fedora 45 openh264 (From Cisco) - x86_ 100% |   1.4 KiB/s | 986.0   B |  00m01s
+ Fedora 45 - x86_64                     100% |  27.2 KiB/s |  20.2 KiB |  00m01s
+ Brave Browser                          100% |   3.4 KiB/s |   2.0 KiB |  00m01s
+ MEGAsync                               100% |   2.9 KiB/s |   1.6 KiB |  00m01s
+ Dropbox Repository                     100% |   2.5 KiB/s |   1.5 KiB |  00m01s
+Repositories loaded.
+Package                                       Arch   Version                         Repository                     Size
+Upgrading:
+ gstreamer1-plugins-good                      x86_64 0:1.28.9-2.fc45                 updates                     7.5 MiB
+   replacing gstreamer1-plugins-good          x86_64 0:1.28.9-1.fc45                 updates                     7.5 MiB
+ gstreamer1-plugins-good-qt                   x86_64 0:1.28.9-2.fc45                 updates                   190.0 KiB
+   replacing gstreamer1-plugins-good-qt       x86_64 0:1.28.9-1.fc45                 updates                   190.0 KiB
+ gstreamer1-plugins-good-qt6                  x86_64 0:1.28.9-2.fc45                 updates                   232.1 KiB
+   replacing gstreamer1-plugins-good-qt6      x86_64 0:1.28.9-1.fc45                 updates                   236.2 KiB
+ kaccounts-integration-qt6                    x86_64 0:26.12.0-1.fc45                updates                   701.5 KiB
+   replacing kaccounts-integration-qt6        x86_64 0:26.08.3-1.fc45                updates                   705.3 KiB
+ kaccounts-providers                          x86_64 0:26.12.0-1.fc45                updates                   361.6 KiB
+   replacing kaccounts-providers              x86_64 0:26.08.3-1.fc45                updates                   361.7 KiB
+ kdegraphics-mobipocket                       x86_64 0:26.12.0-1.fc45                updates                    56.8 KiB
+   replacing kdegraphics-mobipocket           x86_64 0:26.08.3-1.fc45                updates                    56.8 KiB
+ kf6-bluez-qt                                 x86_64 0:6.33.0-2.fc45                 updates                     1.3 MiB
+   replacing kf6-bluez-qt                     x86_64 0:6.32.0-1.fc45                 updates                     1.3 MiB
+ kf6-kcmutils                                 x86_64 0:6.33.0-2.fc45                 updates                     1.3 MiB
+   replacing kf6-kcmutils                     x86_64 0:6.32.0-1.fc45                 updates                     1.2 MiB
+ kf6-kcolorscheme                             x86_64 0:6.33.0-2.fc45                 updates                   244.8 KiB
+   replacing kf6-kcolorscheme                 x86_64 0:6.32.0-1.fc45                 updates                   240.6 KiB
+ kf6-kconfigwidgets                           x86_64 0:6.33.0-2.fc45                 updates                     1.4 MiB
+   replacing kf6-kconfigwidgets               x86_64 0:6.32.0-1.fc45                 updates                     1.4 MiB
+ kf6-kcoreaddons                              x86_64 0:6.33.0-2.fc45                 updates                     2.1 MiB
+   replacing kf6-kcoreaddons                  x86_64 0:6.32.0-1.fc45                 updates                     2.1 MiB
+ kf6-kdbusaddons                              x86_64 0:6.33.0-2.fc45                 updates                   276.6 KiB
+   replacing kf6-kdbusaddons                  x86_64 0:6.32.0-1.fc45                 updates                   285.0 KiB
+ kf6-kdeclarative                             x86_64 0:6.33.0-2.fc45                 updates                   969.6 KiB
+   replacing kf6-kdeclarative                 x86_64 0:6.32.0-1.fc45                 updates                   901.3 KiB
+ kf6-kglobalaccel                             x86_64 0:6.33.0-2.fc45                 updates                   313.9 KiB
+   replacing kf6-kglobalaccel                 x86_64 0:6.32.0-1.fc45                 updates                   308.9 KiB
+ kf6-kguiaddons                               x86_64 0:6.33.0-2.fc45                 updates                   662.0 KiB
+   replacing kf6-kguiaddons                   x86_64 0:6.32.0-1.fc45                 updates                   642.8 KiB
+ kf6-kiconthemes                              x86_64 0:6.33.0-2.fc45                 updates                   688.0 KiB
+   replacing kf6-kiconthemes                  x86_64 0:6.32.0-1.fc45                 updates                   670.1 KiB
+ kf6-kio-core                                 x86_64 0:6.33.0-2.fc45                 updates                     2.6 MiB
+   replacing kf6-kio-core                     x86_64 0:6.32.0-1.fc45                 updates                     2.5 MiB
+ kf6-kio-core-libs                            x86_64 0:6.33.0-2.fc45                 updates                     1.7 MiB
+   replacing kf6-kio-core-libs                x86_64 0:6.32.0-1.fc45                 updates                     1.7 MiB
+ kf6-kio-doc                                  noarch 0:6.33.0-2.fc45                 updates                    12.4 MiB
+   replacing kf6-kio-doc                      noarch 0:6.32.0-1.fc45                 updates                    12.2 MiB
+ kf6-kio-file-widgets                         x86_64 0:6.33.0-2.fc45                 updates                     1.2 MiB
+   replacing kf6-kio-file-widgets             x86_64 0:6.32.0-1.fc45                 updates                     1.2 MiB
+ kf6-kio-gui                                  x86_64 0:6.33.0-2.fc45                 updates                   597.6 KiB
+   replacing kf6-kio-gui                      x86_64 0:6.32.0-1.fc45                 updates                   593.7 KiB
+ kf6-kio-widgets                              x86_64 0:6.33.0-2.fc45                 updates                   246.0 KiB
+   replacing kf6-kio-widgets                  x86_64 0:6.32.0-1.fc45                 updates                   246.0 KiB
+ kf6-kio-widgets-libs                         x86_64 0:6.33.0-2.fc45                 updates                     1.3 MiB
+   replacing kf6-kio-widgets-libs             x86_64 0:6.32.0-1.fc45                 updates                     1.3 MiB
+ kf6-kirigami                                 x86_64 0:6.33.0-2.fc45                 updates                     7.3 MiB
+   replacing kf6-kirigami                     x86_64 0:6.32.0-1.fc45                 updates                     6.2 MiB
+ kf6-kjobwidgets                              x86_64 0:6.33.0-2.fc45                 updates                   597.8 KiB
+   replacing kf6-kjobwidgets                  x86_64 0:6.32.0-1.fc45                 updates                   595.4 KiB
+ kf6-knotifications                           x86_64 0:6.33.0-2.fc45                 updates                   422.9 KiB
+   replacing kf6-knotifications               x86_64 0:6.32.0-1.fc45                 updates                   426.7 KiB
+ kf6-kwidgetsaddons                           x86_64 0:6.33.0-2.fc45                 updates                     5.1 MiB
+   replacing kf6-kwidgetsaddons               x86_64 0:6.32.0-1.fc45                 updates                     5.1 MiB
+ kf6-kwindowsystem                            x86_64 0:6.33.0-2.fc45                 updates                   759.5 KiB
+   replacing kf6-kwindowsystem                x86_64 0:6.32.0-1.fc45                 updates                   740.0 KiB
+ kf6-kxmlgui                                  x86_64 0:6.33.0-2.fc45                 updates                     3.3 MiB
+   replacing kf6-kxmlgui                      x86_64 0:6.32.0-1.fc45                 updates                     3.3 MiB
+ kf6-purpose                                  x86_64 0:6.33.0-2.fc45                 updates                     2.4 MiB
+   replacing kf6-purpose                      x86_64 0:6.32.0-1.fc45                 updates                     2.3 MiB
+ kio-extras                                   x86_64 0:26.12.0-1.fc45                updates                     6.8 MiB
+   replacing kio-extras                       x86_64 0:26.08.3-1.fc45                updates                     7.7 MiB
+ kolourpaint                                  x86_64 0:26.12.0-1.fc45                updates                     9.4 MiB
+   replacing kolourpaint                      x86_64 0:26.08.3-1.fc45                updates                     9.4 MiB
+ kolourpaint-libs                             x86_64 0:26.12.0-1.fc45                updates                    72.2 KiB
+   replacing kolourpaint-libs                 x86_64 0:26.08.3-1.fc45                updates                    72.2 KiB
+ ksanecore                                    x86_64 0:26.12.0-1.fc45                updates                   350.4 KiB
+   replacing ksanecore                        x86_64 0:26.08.3-1.fc45                updates                   345.4 KiB
+ libcupsfilters                               x86_64 1:2.2.1^20261125.c13d9e8-3.fc45 updates                     1.4 MiB
+   replacing libcupsfilters                   x86_64 1:2.2.1^20261125.c13d9e8-2.fc45 updates                     1.4 MiB
+ libkexiv2-qt6                                x86_64 0:26.12.0-1.fc45                updates                   428.6 KiB
+   replacing libkexiv2-qt6                    x86_64 0:26.08.3-1.fc45                updates                   432.6 KiB
+ libksane                                     x86_64 0:26.12.0-1.fc45                updates                   741.8 KiB
+   replacing libksane                         x86_64 0:26.08.3-1.fc45                updates                   746.5 KiB
+ megasync                                     x86_64 0:7.0.0-3.1                     MEGAsync                  143.1 MiB
+   replacing megasync                         x86_64 0:7.0.0-2.1                     MEGAsync                  143.2 MiB
+ nautilus-megasync                            x86_64 0:7.0.0-1.1                     MEGAsync                   73.7 KiB
+   replacing nautilus-megasync                x86_64 0:6.7.0.3-1.fc45                rpmfusion-nonfree-updates  31.6 KiB
+ okular                                       x86_64 0:26.12.0-1.fc45                updates                     7.2 MiB
+   replacing okular                           x86_64 0:26.08.3-1.fc45                updates                     7.2 MiB
+ okular-libs                                  x86_64 0:26.12.0-1.fc45                updates                     1.4 MiB
+   replacing okular-libs                      x86_64 0:26.08.3-1.fc45                updates                     1.4 MiB
+ okular-part                                  x86_64 0:26.12.0-1.fc45                updates                    11.5 MiB
+   replacing okular-part                      x86_64 0:26.08.3-1.fc45                updates                    11.1 MiB
+ qt6-qt5compat                                x86_64 0:6.12.1-1.fc45                 updates                     2.3 MiB
+   replacing qt6-qt5compat                    x86_64 0:6.11.2-1.fc45                 fedora                      2.1 MiB
+ qt6-qtbase                                   x86_64 0:6.12.1-1.fc45                 updates                    14.2 MiB
+   replacing qt6-qtbase                       x86_64 0:6.11.2-4.fc45                 updates                    13.9 MiB
+ qt6-qtbase-common                            noarch 0:6.12.1-1.fc45                 updates                    76.0   B
+   replacing qt6-qtbase-common                noarch 0:6.11.2-4.fc45                 updates                    76.0   B
+ qt6-qtbase-gui                               x86_64 0:6.12.1-1.fc45                 updates                    27.6 MiB
+   replacing qt6-qtbase-gui                   x86_64 0:6.11.2-4.fc45                 updates                    27.4 MiB
+ qt6-qtdeclarative                            x86_64 0:6.12.1-1.fc45                 updates                    69.3 MiB
+   replacing qt6-qtdeclarative                x86_64 0:6.11.2-3.fc45                 updates                    59.3 MiB
+ qt6-qtimageformats                           x86_64 0:6.12.1-1.fc45                 updates                   385.9 KiB
+   replacing qt6-qtimageformats               x86_64 0:6.11.2-1.fc45                 fedora                    435.4 KiB
+ qt6-qtmultimedia                             x86_64 0:6.12.1-1.fc45                 updates                     4.7 MiB
+   replacing qt6-qtmultimedia                 x86_64 0:6.11.2-2.fc45                 fedora                      4.4 MiB
+ qt6-qtpdf                                    x86_64 0:6.140.0-2.fc45                updates                    24.9 MiB
+   replacing qt6-qtpdf                        x86_64 0:6.11.2-4.fc45                 fedora                     24.4 MiB
+ qt6-qtpositioning                            x86_64 0:6.12.1-1.fc45                 updates                     1.6 MiB
+   replacing qt6-qtpositioning                x86_64 0:6.11.2-1.fc45                 fedora                      1.6 MiB
+ qt6-qtquick3d                                x86_64 0:6.12.1-1.fc45                 updates                    15.9 MiB
+   replacing qt6-qtquick3d                    x86_64 0:6.11.2-1.fc45                 fedora                     15.6 MiB
+ qt6-qtquicktimeline                          x86_64 0:6.12.1-1.fc45                 updates                   296.2 KiB
+   replacing qt6-qtquicktimeline              x86_64 0:6.11.2-1.fc45                 fedora                    308.2 KiB
+ qt6-qtscxml                                  x86_64 0:6.12.1-1.fc45                 updates                     1.9 MiB
+   replacing qt6-qtscxml                      x86_64 0:6.11.2-1.fc45                 fedora                      1.9 MiB
+ qt6-qtserialport                             x86_64 0:6.12.1-1.fc45                 updates                   230.5 KiB
+   replacing qt6-qtserialport                 x86_64 0:6.11.2-1.fc45                 fedora                    230.3 KiB
+ qt6-qtshadertools                            x86_64 0:6.12.1-1.fc45                 updates                     7.2 MiB
+   replacing qt6-qtshadertools                x86_64 0:6.11.2-1.fc45                 fedora                      7.0 MiB
+ qt6-qtspeech                                 x86_64 0:6.12.1-1.fc45                 updates                   376.3 KiB
+   replacing qt6-qtspeech                     x86_64 0:6.11.2-1.fc45                 fedora                    375.9 KiB
+ qt6-qtspeech-flite                           x86_64 0:6.12.1-1.fc45                 updates                   144.4 KiB
+   replacing qt6-qtspeech-flite               x86_64 0:6.11.2-1.fc45                 fedora                    143.7 KiB
+ qt6-qtspeech-speechd                         x86_64 0:6.12.1-1.fc45                 updates                    69.6 KiB
+   replacing qt6-qtspeech-speechd             x86_64 0:6.11.2-1.fc45                 fedora                     68.9 KiB
+ qt6-qtsvg                                    x86_64 0:6.12.1-1.fc45                 updates                   955.7 KiB
+   replacing qt6-qtsvg                        x86_64 0:6.11.2-1.fc45                 fedora                    947.8 KiB
+ qt6-qtwayland                                x86_64 0:6.12.1-1.fc45                 updates                     3.6 MiB
+   replacing qt6-qtwayland                    x86_64 0:6.11.2-1.fc45                 fedora                      3.3 MiB
+ qt6-qtwayland-adwaita-decoration             x86_64 0:6.12.1-1.fc45                 updates                   132.4 KiB
+   replacing qt6-qtwayland-adwaita-decoration x86_64 0:6.11.2-1.fc45                 fedora                    131.7 KiB
+ qt6-qtwebchannel                             x86_64 0:6.12.1-1.fc45                 updates                   464.2 KiB
+   replacing qt6-qtwebchannel                 x86_64 0:6.11.2-1.fc45                 fedora                    459.5 KiB
+ qt6-qtwebengine                              x86_64 0:6.140.0-2.fc45                updates                   277.9 MiB
+   replacing qt6-qtwebengine                  x86_64 0:6.11.2-4.fc45                 fedora                    276.9 MiB
+ signon-kwallet-extension                     x86_64 0:26.12.0-1.fc45                updates                    54.8 KiB
+   replacing signon-kwallet-extension         x86_64 0:26.08.3-1.fc45                updates                    54.8 KiB
+
+Transaction Summary:
+ Upgrading:         65 packages
+ Replacing:         65 packages
+
+Total size of inbound packages is 240 MiB. Need to download 240 MiB.
+After this operation, 14 MiB extra will be used (install 695 MiB, remove 680 MiB).
+Is this ok [y/N]: 

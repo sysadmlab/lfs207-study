@@ -14,7 +14,7 @@ The five packages can be downloaded using the following command:
 
 <img width="1580" height="200" alt="downloading-kernel-packages" src="https://github.com/user-attachments/assets/948bc6d1-84c0-48b0-b13a-12e7335f1db0" />
 
-It's better to store these packages together in a separate directory.
+It's better to store these packages together in a separate directory because the packages sort out the dependencies among themselves.
 
 Then I performed the dry run as shown in the image below:
 
@@ -27,3 +27,6 @@ Since the dry run is successful, I installed the updated kernel packages and reb
 After the reboot, I executed the command **uname -r** to confirm which kernel is currently loaded.
 
 <img width="624" height="95" alt="checking-currently-loaded-kernel" src="https://github.com/user-attachments/assets/83fc6508-c131-4444-ac5d-d41234d0a455" />
+
+### Note
+From internet search I understood that it is enough to specify **.rpm** in the installation command instead of specifying one file (or) installing each file one by one.

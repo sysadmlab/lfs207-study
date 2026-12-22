@@ -5,23 +5,23 @@ The **rpm2archive** and the **rpm2cpio** utilities are used to extract the files
 Extracting the contents of a package would help a SysAdmin in a few ways:
 
 1. Compare different versions to find what has changed
-2. Replaced a deleted or a broken file and restore function
+2. Replace a deleted or a broken file and restore function
 3. Extract rpm packages in non-rpm systems
-4. Extract rpm packages to the current directory without installing
+4. Inspect a third-party package before installing it
 
 
 ## rpm2archive
 
-When a **.rpm** file is given as input to this package, it creates a **compressed tar** file as output. For example, the command **rpm2archive package.rpm** will output
+When a **.rpm** file is given as input to this utility, it creates a **compressed tar** file as output. For example, the command **rpm2archive package.rpm** will output
 the file **package.rpm.tgz**, shown below:
 
 <img width="758" height="185" alt="rpm2archive-demo01" src="https://github.com/user-attachments/assets/ff4a8037-934d-488b-8c9f-cd815836629e" />
 
-I can input an **.rpm** file and pipe the output to the **tar** command to see the output on the screen.
+I can input an **.rpm** file and pipe the output to the **tar** command; the output on the screen is because I used the **-v** option.
 
 For example, the command **rpm2archive - <package.rpm | tar -xzv**  takes the file **package.rpm** as input. 
 
-The utility then creates a **compressed tar file** and passes it on to the **tar** command. 
+The utility then passed the output which is **piped** to the to the **tar** command. No file is created on disk.
 
 With the specified options **-x** **-z** and **-v** the **tar** command:
 
@@ -32,7 +32,7 @@ With the specified options **-x** **-z** and **-v** the **tar** command:
 <img width="1049" height="982" alt="rpm2archive-demo02" src="https://github.com/user-attachments/assets/944e5283-e92e-4cab-b27c-14eb2f99cf99" />
 
 ### Note:
-While this command **rpm2archive package.rpm** will produce **package.rpm.tgz** as output, **rpm2archive - <package.rpm** this will result in an error. That is because
+While this command **rpm2archive package.rpm** will produce **package.rpm.tgz** as output, **rpm2archive - <package.rpm** will result in an error. That is because
 the archive **cannot be output to the terminal**
 
 <img width="753" height="114" alt="rpm2archive-demo03" src="https://github.com/user-attachments/assets/dae4a356-ae35-4388-aec3-972fe90ff80d" />
@@ -46,11 +46,11 @@ As shown in the image above, with the command **rpm2archive - <zsh-5.9-15.el10.x
 
 ## rpm2cpio
 
-The **rpm2cpio** command, unlike the **rpm2archive** command, does **NOT** give a archive file as output when an **.rpm** is mentioned as an argument.
+The **rpm2cpio** command, unlike the **rpm2archive** command, does **NOT** give an archive file as output when an **.rpm** is mentioned as an argument.
 
-The command **rpm2cpio package.rpm** will **NOT** automatically result in **package.rpm.cpio**. Instead the output must to be redirected by specifying a filename.
+The command **rpm2cpio package.rpm** will **NOT** automatically result in **package.rpm.cpio**. Instead the output must be redirected by specifying a filename.
 
-Executing the command **rpm2cpio package.rpm** will result in "**Error: refusing to output cpio data to terminal**" - similar to the **rpm2archive** command.
+Executing the command **rpm2cpio package.rpm** will result in "**Error: refusing to output cpio data to terminal**".
 
 <img width="783" height="171" alt="rpm2cpio-demo01" src="https://github.com/user-attachments/assets/a3ab6d38-f0a8-4d77-9cb2-9f600d39355b" />
 
@@ -73,7 +73,7 @@ Without the option **-d** the command would fail with errors. See image below:
 <img width="885" height="419" alt="rpm2cpio-demo05" src="https://github.com/user-attachments/assets/1918d5a8-a849-4668-b63a-5aa0bc7c6eaf" />
 
 ### One-step method:
-Instead of creating a **.cpio** file from an **.rpm** package. and then extracting the **.cpio** file for the contents of the package, I can execute the command
+Instead of creating a **.cpio** file from an **.rpm** package and then extracting the **.cpio** file for the contents of the package, I can execute the command
 **rpm2cpio package.rpm | cpio -ivd** 
 The above command will **pipe** the output of the first command to the **cpio** command without creating an intermediary file on disk. What I end up with are
 the extracted contents of the **.rpm** file.

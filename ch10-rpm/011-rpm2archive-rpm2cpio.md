@@ -21,7 +21,7 @@ I can input an **.rpm** file and pipe the output to the **tar** command; the out
 
 For example, the command **rpm2archive - <package.rpm | tar -xzv**  takes the file **package.rpm** as input. 
 
-The utility then passed the output which is **piped** to the to the **tar** command. No file is created on disk.
+The utility then passes the output which is **piped** to the **tar** command. No intermediary **.tgz** file is created on disk.
 
 With the specified options **-x** **-z** and **-v** the **tar** command:
 

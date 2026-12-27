@@ -2,7 +2,7 @@
 
 ## Lessons Learnt while learning "dnf search" command
 
-While learning about the **search** query, I learnt an important aspect about in **dnf**.
+While learning about the **search** query, I learnt an important aspect of **dnf**.
 
 First, I executed the command **sudo dnf clean all** and I expected that the **cache** file at **/var/cache/dnf** will be cleared. As expected the **cache** was cleared.
 
@@ -10,7 +10,8 @@ Then, I executed the command **dnf search zsh**, expecting **dnf** to connect wi
 
 However, **dnf** did not connect to repositories for the search query, but responded from local cache. This situation caught me by surprise.
 
-Researching further on this, it was only then I learnt that **dnf** has a separate cache for privileged users and a separate one for standard users.
+Researching further on this, it was only then I learnt that in **Rocky Linux 9.x** and **Rocky Linux 10.x**, systems that are based on **DNF4**, **dnf** has a separate cache for 
+privileged users and a separate one for standard users.
 
 The command **sudo dnf clean all** cleaned the **root's** cache, but the query that I ran **dnf search zsh** searched the standard user's cache.
 
@@ -18,7 +19,9 @@ Therefore, each standard user has a **dnf** cache which can be cleared by the us
 
 Cache Directory - **root** user's cache is located at **/var/cache/dnf**
 
-Cache Directory - **normal** user's cache is located at **/var/tmp/dnf-username-alphanumerals
+Cache Directory - **normal** user's cache is located at **/var/tmp/dnf-username-alphanumerals**
+
+However, the above locations do **NOT** apply to the latest **DNF5**. Cache locations are different in **DNF5**
 
 ### Image 01 - Cleared dnf cache as root user (using sudo)
 

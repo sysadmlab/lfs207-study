@@ -15,6 +15,8 @@ As shown in the image above, the user has to Press y/N to confirm whether to con
 
 To install package from file, the command is **sudo dnf install /path/to/package.rpm**
 
+The main reason to use **dnf** to install a locally saved package instead of using **rpm -i** is because **dnf** can resolve the dependency issues.
+
 <img width="1646" height="364" alt="dnf-install-rpm-file" src="https://github.com/user-attachments/assets/d1575b7e-9f80-4c04-acfe-9ede6f4cb7bb" />
 
 ## Removing a package
@@ -46,6 +48,14 @@ A group and its packages can be removed using the command **sudo dnf group remov
 
 <img width="1602" height="785" alt="dnf-group-remove" src="https://github.com/user-attachments/assets/94a9faed-fa2c-4d72-95c0-f54fae1fc961" />
 
+## Check which packages can be upgrade
+
+The command to both refresh the cache, check, and list which packages can be upgraded is **sudo dnf check-update**
+
+<img width="1750" height="446" alt="dnf-check-update01" src="https://github.com/user-attachments/assets/e74ea897-f025-4e49-bfcf-71b246d2ca57" />
+
+<img width="1750" height="446" alt="dnf-check-update02" src="https://github.com/user-attachments/assets/04c9a549-0967-4f28-8bfd-4b6cc518efa5" />
+
 ## Upgrading a package
 
 To upgrade a package, execute the command **sudo dnf upgrade package-name**
@@ -55,6 +65,10 @@ To upgrade a package, execute the command **sudo dnf upgrade package-name**
 ## Upgrading all packages
 
 The command dnf **update** has been deprecated and has been replaced with dnf **upgrade**
+
+The command to upgrade all packages is **sudo dnf upgrade**
+
+Before running this command the command **sudo dnf check-update** can be executed to have an idea of the upgrades available.
 
 <img width="1742" height="463" alt="dnf-upgrade01" src="https://github.com/user-attachments/assets/aa069a79-f033-4556-b0de-f70fe26778e3" />
 
